@@ -1,8 +1,8 @@
 {
-"versionCode": 21,
-"versionName": "1.7.5",
-"changelog": "1. 极简精简「跳过片头尾」弹窗，移除重复预设按钮\n2. 右上角重置按钮改为纯图标样式，保留流体滑块与 ±1s 微调",
-"apkUrl": "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.7.5/MKAudio-v1.7.5-release.apk",
-"apkSizeBytes": 6667548,
+"versionCode": 22,
+"versionName": "1.7.6",
+"changelog": "1. 听书源引擎升级为「播放/浏览双独立通道」，推荐与搜索不再阻塞播放解析\n2. 切源/切集即时中断废弃网络请求，并复用 TLS 与 HTTP/2 长连接显著提速",
+"apkUrl": "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.7.6/MKAudio-v1.7.6-release.apk",
+"apkSizeBytes": 6683932,
 "forceUpdate": false
 }
