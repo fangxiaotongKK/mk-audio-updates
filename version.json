@@ -1,8 +1,8 @@
 {
-    "versionCode":  25,
-    "versionName":  "1.8.2",
-    "changelog":  "1. 书架返回过程帧补齐左上角来源标签、置顶/播放声波与右侧菜单图标，归位零闪烁\n2. 在线找书返回过程帧完整保留三行信息（标题/主播/简介），收合归位丝滑无缝\n3. 动效深度省电优化：静止与暂停时彻底停止后台动画帧唤醒（零空转耗电）",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.2/MKAudio-v1.8.2-release.apk",
-    "apkSizeBytes":  6683932,
+    "versionCode":  31,
+    "versionName":  "1.8.8",
+    "changelog":  "1. 修复检查更新首次点击无响应/需连点两次的问题：升级为多镜像并发竞速检测并新增即时检测加载态\n2. 修复播放器弹出后段卡顿跳帧问题：改为零重组 GPU 绘制层滑出与亚像素弹簧收尾，全程丝滑\n3. 全链路省电优化：暂停/熄屏零轮询与零界面刷新、停止被遮挡声波动画、移除多余高刷进度弹簧与实时模糊并优化听书网络缓冲\n4. 细节视觉升级：文字轻提示条改为紧贴文字的居中圆角胶囊；书架菜单升级为大圆角图标列表；跳过片头尾弹窗统一为选集列表同风格排布",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.8/MKAudio-v1.8.8-release.apk",
+    "apkSizeBytes":  6680804,
     "forceUpdate":  false
 }
