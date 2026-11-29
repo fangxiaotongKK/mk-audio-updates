@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.8.1",
-    "changelog":  "1. 精调书架「小红书式原位容器缩放」返回衔接：后半段封面卡片原位精准归位\n2. 在线找书与本地音频升级「ColorOS 短信式横条容器变换」：返回后半段顺滑收合回原列表行",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.1/MKAudio-v1.8.1-release.apk",
+    "versionCode":  25,
+    "versionName":  "1.8.2",
+    "changelog":  "1. 书架返回过程帧补齐左上角来源标签、置顶/播放声波与右侧菜单图标，归位零闪烁\n2. 在线找书返回过程帧完整保留三行信息（标题/主播/简介），收合归位丝滑无缝\n3. 动效深度省电优化：静止与暂停时彻底停止后台动画帧唤醒（零空转耗电）",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.2/MKAudio-v1.8.2-release.apk",
     "apkSizeBytes":  6683932,
     "forceUpdate":  false
 }
