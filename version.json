@@ -1,8 +1,8 @@
 {
-"versionCode": 22,
-"versionName": "1.7.6",
-"changelog": "1. 听书源引擎升级为「播放/浏览双独立通道」，推荐与搜索不再阻塞播放解析\n2. 切源/切集即时中断废弃网络请求，并复用 TLS 与 HTTP/2 长连接显著提速",
-"apkUrl": "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.7.6/MKAudio-v1.7.6-release.apk",
-"apkSizeBytes": 6683932,
-"forceUpdate": false
+  "versionCode": 23,
+  "versionName": "1.8.0",
+  "changelog": "1. 书架与在线找书点击封面全新升级「小红书式原位丝滑缩放」弹出与返回动效（纯 GPU 零重组渲染）\n2. 书架顶部标题与「全部/收藏/最近/本地」分区栏支持吸顶固定，上滑浏览不移走\n3. 退出正在加载中的长篇目录时立即中断底层网络请求，不阻塞后续操作",
+  "apkUrl": "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.0/MKAudio-v1.8.0-release.apk",
+  "apkSizeBytes": 6683932,
+  "forceUpdate": false
 }
