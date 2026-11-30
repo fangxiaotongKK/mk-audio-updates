@@ -1,8 +1,8 @@
 {
-    "versionCode":  31,
-    "versionName":  "1.8.8",
-    "changelog":  "1. 修复检查更新首次点击无响应/需连点两次的问题：升级为多镜像并发竞速检测并新增即时检测加载态\n2. 修复播放器弹出后段卡顿跳帧问题：改为零重组 GPU 绘制层滑出与亚像素弹簧收尾，全程丝滑\n3. 全链路省电优化：暂停/熄屏零轮询与零界面刷新、停止被遮挡声波动画、移除多余高刷进度弹簧与实时模糊并优化听书网络缓冲\n4. 细节视觉升级：文字轻提示条改为紧贴文字的居中圆角胶囊；书架菜单升级为大圆角图标列表；跳过片头尾弹窗统一为选集列表同风格排布",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.8/MKAudio-v1.8.8-release.apk",
+    "versionCode":  32,
+    "versionName":  "1.8.9",
+    "changelog":  "1. 根治息屏后台切下一集无声/解析失败：在本集结束前约 35 秒（播放仍活跃且持锁期间）提前预解析并无缝预挂载下一集进 Media3 播放队列，切集不再触发 STATE_ENDED 掉锁断网（内置断网 12 秒冷却 + 单集最多 2 次限流保护，绝不空转耗电）\n2. 补齐切集过渡期唤醒锁（PARTIAL_WAKE_LOCK）与 45 秒短 TTL 连接池，彻底消除长时间息屏后 NAT 假死连接导致的偶发解析失败\n3. 升级按链接隔离的防盗链请求头注册表，支持上下集同时安全预缓冲且不互相覆盖",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.9/MKAudio-v1.8.9-release.apk",
     "apkSizeBytes":  6680804,
     "forceUpdate":  false
 }
