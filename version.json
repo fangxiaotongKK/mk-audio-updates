@@ -1,8 +1,8 @@
 {
-    "versionCode":  34,
-    "versionName":  "1.8.11",
-    "changelog":  "1. 修复返回动效后段拖尾挡触控导致不跟手/无法随时打断的问题：返回瞬间立即透传底层触控，可在缩回途中随时点击其他书籍、滑动书架或切换底栏\n2. 优化弹出与收起弹簧收尾阈值（消除约 250ms 隐形拖尾），同书连点可空中丝滑反向接续，整体更跟手轻快",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.11/MKAudio-v1.8.11-release.apk",
+    "versionCode":  35,
+    "versionName":  "1.8.12",
+    "changelog":  "1. 主动解锁屏幕原生高刷模式（支持 ColorOS 120Hz 动态刷新率，静止时 LTPO 自动降频省电），动效帧率翻倍更顺畅\n2. 彻底清除书架镜像与详情页中 Material3 Surface 隐藏的触控拦截，书架返回缩回途中点击同一本或另一本书均可零延迟打断并立即弹出\n3. 播放器「跳过片头尾」与「选集」重做为应用内 GPU 面板，彻底摆脱系统 Dialog 挡触控，收起途中可随时打断重开或切换；并移除详情页离屏渲染层、加入柔和弧线弹性曲线",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.12/MKAudio-v1.8.12-release.apk",
     "apkSizeBytes":  6680804,
     "forceUpdate":  false
 }
