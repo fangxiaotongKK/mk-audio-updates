@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "1.8.10",
-    "changelog":  "1. 播放器页面精简去掉右上角重复收藏红心按钮，界面更纯粹\n2. 修复书架/找书滚动至底部的专辑返回时卡片位置闪现跳动的问题\n3. 精调书架与在线找书弹出/返回弹簧物理曲线，消除返回前段过快突兀感，全程更柔和丝滑\n4. 深色模式全新升级为低眩光冷色调「静夜雾蓝」：降低背景与文字对比度、去掉刺眼橘黄改用柔和雾蓝高亮，并给深色模式封面加入柔光护眼遮罩",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.10/MKAudio-v1.8.10-release.apk",
+    "versionCode":  34,
+    "versionName":  "1.8.11",
+    "changelog":  "1. 修复返回动效后段拖尾挡触控导致不跟手/无法随时打断的问题：返回瞬间立即透传底层触控，可在缩回途中随时点击其他书籍、滑动书架或切换底栏\n2. 优化弹出与收起弹簧收尾阈值（消除约 250ms 隐形拖尾），同书连点可空中丝滑反向接续，整体更跟手轻快",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.11/MKAudio-v1.8.11-release.apk",
     "apkSizeBytes":  6680804,
     "forceUpdate":  false
 }
