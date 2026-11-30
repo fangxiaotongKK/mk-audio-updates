@@ -1,8 +1,8 @@
 {
-    "versionCode":  35,
-    "versionName":  "1.8.12",
-    "changelog":  "1. 主动解锁屏幕原生高刷模式（支持 ColorOS 120Hz 动态刷新率，静止时 LTPO 自动降频省电），动效帧率翻倍更顺畅\n2. 彻底清除书架镜像与详情页中 Material3 Surface 隐藏的触控拦截，书架返回缩回途中点击同一本或另一本书均可零延迟打断并立即弹出\n3. 播放器「跳过片头尾」与「选集」重做为应用内 GPU 面板，彻底摆脱系统 Dialog 挡触控，收起途中可随时打断重开或切换；并移除详情页离屏渲染层、加入柔和弧线弹性曲线",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.12/MKAudio-v1.8.12-release.apk",
-    "apkSizeBytes":  6680804,
+    "versionCode":  37,
+    "versionName":  "1.8.14",
+    "changelog":  "1. 修复书架与在线找书弹出/返回动效中段闪白问题：卡片镜像全程实底承接、详情页叠层淡入淡出，零闪白且保持随时可打断\n2. 设置页新增「屏幕刷新率」开关：支持在「系统自适应（更省电）」与「强制 120Hz（极致顺滑）」之间实时一键切换，无需重启应用",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.14/MKAudio-v1.8.14-release.apk",
+    "apkSizeBytes":  6697188,
     "forceUpdate":  false
 }
