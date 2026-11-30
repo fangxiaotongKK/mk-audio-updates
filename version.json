@@ -1,8 +1,8 @@
 {
-    "versionCode":  32,
-    "versionName":  "1.8.9",
-    "changelog":  "1. 根治息屏后台切下一集无声/解析失败：在本集结束前约 35 秒（播放仍活跃且持锁期间）提前预解析并无缝预挂载下一集进 Media3 播放队列，切集不再触发 STATE_ENDED 掉锁断网（内置断网 12 秒冷却 + 单集最多 2 次限流保护，绝不空转耗电）\n2. 补齐切集过渡期唤醒锁（PARTIAL_WAKE_LOCK）与 45 秒短 TTL 连接池，彻底消除长时间息屏后 NAT 假死连接导致的偶发解析失败\n3. 升级按链接隔离的防盗链请求头注册表，支持上下集同时安全预缓冲且不互相覆盖",
-    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.9/MKAudio-v1.8.9-release.apk",
+    "versionCode":  33,
+    "versionName":  "1.8.10",
+    "changelog":  "1. 播放器页面精简去掉右上角重复收藏红心按钮，界面更纯粹\n2. 修复书架/找书滚动至底部的专辑返回时卡片位置闪现跳动的问题\n3. 精调书架与在线找书弹出/返回弹簧物理曲线，消除返回前段过快突兀感，全程更柔和丝滑\n4. 深色模式全新升级为低眩光冷色调「静夜雾蓝」：降低背景与文字对比度、去掉刺眼橘黄改用柔和雾蓝高亮，并给深色模式封面加入柔光护眼遮罩",
+    "apkUrl":  "https://github.com/fangxiaotongKK/mk-audio-updates/releases/download/v1.8.10/MKAudio-v1.8.10-release.apk",
     "apkSizeBytes":  6680804,
     "forceUpdate":  false
 }
